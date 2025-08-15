@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<title>Mòpyon</title>
+
+<style>
+ * { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, red, purple, blue);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+      
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      font-weight: 700;
+    }
+    h2 {
+      font-size: clamp(1.4rem, 3vw, 2.5rem);
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+      font-weight: 400;
+    }
+        p {
+      max-width: 800px;
+      margin: 0 auto 30px;
+      line-height: 1.8;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      text-align: center;
+      padding: 0 20px;
+    }
+    .btn-main {
+      background-color: white;
+      color: red;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      margin: 20px auto;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      max-width: 600px;
+      font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+      line-height: 1.4;
+    }
+    .btn-main:hover {
+      background-color: red;
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+    .social-buttons {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .social-buttons a {
+      background-color: white;
+      color: red;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      font-size: clamp(0.9rem, 1.2vw, 1rem);
+      white-space: nowrap;
+    }
+    .social-buttons a:hover {
+      background-color: red;
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    footer {
+      margin-top: 40px;
+      font-size: clamp(0.9rem, 1.2vw, 1rem);
+      font-weight: bold;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    }
+
+    .hidden-link {
+        display: none;
+        margin-top: 1em;
+        font-weight: bold;
+        background: white;
+        padding: 0.5em 1em;
+        border-radius: 6px;
+    }
+
+    /* Media Query pour mobile */
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 2.2rem;
+        }
+        h2 {
+            font-size: 1.2rem;
+        }
+        p {
+            font-size: 1rem;
+        }
+    }
+/* Desktop specific improvements */
+@media (min-width: 768px) {
+  body {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  p {
+    text-align: center;
+    font-size: 1.1rem;
+  }
+  .social-buttons {
+    margin-top: 40px;
+  }
+}
+</style>
+</head>
+<body>
+  <div style="max-width: 1000px; margin: 0 auto;">
+<h1>Mòpyon</h1>
+<h2>Jwe epi fè lajan nan mwens ke 3 minit !</h2>
+
+<p>
+Mòpyon se yon platfòm 100% anliy ki pèmèt moun jwe jwèt Mòpyon an ansanm epi pou yo parye sou tèt yo.
+Jwè ki genyen an genyen miz total pati a, sa vle di si chak jwè t parye 100 dola jwè ki genyen an ap fè 200 dola. 
+Chak jwè gen posibilite pou yo genyen epi fè lajan nan yon ti kras tan, sèlman 3 oubyen 4 minit. 
+Nan sans sa Mòpyon se meyè fason pou w fè lajan fasil e rapid nan koze paryaj paske nou pa vann fo espwa menm jan ak anpil lòt sistèm paryaj. 
+Anplis de sa, Mòpyon pa yon jwèt aza. Sa vle di ou mèt kè w poze ak platfòm nou an.
+</p>
+
+<button class="btn-main" onclick="shareOnWhatsApp()">
+    Pataje mesaj nou an a 5 zanmi w pou w ka jwenn lyen sit Mòpyon an silvouplè
+</button>
+
+<div id="siteLink" class="hidden-link">
+    👉 <a href="https://mopyonht.github.io/1/" target="_blank">https://mopyonht.github.io/1/</a>
+</div>
+
+<div class="social-buttons">
+    <a href="https://www.tiktok.com/@mopyon.ht" target="_blank">Suiv nou sou TikTok</a>
+    <a href="https://whatsapp.com/channel/0029Vb6Io3uHQbS9sIk6zs3d" target="_blank">Suiv nou sou WhatsApp</a>
+    <a href="https://www.instagram.com/mopyon.ht?igsh=MXZjZGRjaG1rYWhwcg==" target="_blank">Suiv nou sou Instagram</a>
+</div>
+
+<script>
+function shareOnWhatsApp() {
+    const message = encodeURIComponent(
+        "🔥🔥🔥Ou vle fè lajan rapid chak jou ? Mòpyon se solisyon an ! Mòpyon se yon inisyativ orijinal pou bay chak moun chans pou yo fè lajan tout bon vre. Wap sèlman jwe jwèt mòpyon an epi fè lajan.\nKlike sou lyen sa pou plis enfo : https://mopyonht.github.io/pub/"
+    );
+    const url = `https://api.whatsapp.com/send?text=${message}`;
+    window.open(url, "_blank");
+    
+
+function showLinkWithDelay(event) {
+  // Laisse WhatsApp s'ouvrir
+  setTimeout(function() {
+    document.getElementById('site-link').style.display = 'block';
+  }, 3000); // délai en ms → ici 5 secondes
+}
+    // Affiche le lien après clic
+    document.getElementById("siteLink").style.display = "block";
+}
+</script>
+
+</body>
+</html>
